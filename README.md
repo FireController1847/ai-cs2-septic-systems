@@ -32,17 +32,24 @@ That distinction matters when reading the codebase:
 
 ## What is Septic Systems?
 
-Septic Systems is a Cities: Skylines II mod currently in its initial setup phase.
+Septic Systems is a Cities: Skylines II mod that introduces compact, expandable sewage treatment infrastructure for rural communities, small towns, and isolated developments without requiring access to a body of water.
 
-Planned features, mechanics, compatibility notes, and gameplay details will be documented here as the mod takes shape.
+The mod includes:
+
+- **Septic Tank:** A 3×2 tile sewage treatment facility with an integrated drain field.
+- **Drain Field Expansion:** A repeatable 3×3 tile upgrade that increases sewage processing capacity.
+
+Both assets feature custom models, materials, icons, and landscaping.
 
 ## Getting started
 
-This repository has just been initialized and does not yet contain a buildable mod project or published release. Build prerequisites, local setup steps, and installation instructions will be added once the project structure is in place.
+The mod is designed for distribution through Paradox Mods. Once installed and enabled in your active playset, septic systems can be found in the water and sewage services menu.
 
 ## Project shape
 
-Project layout, build tooling, and technical documentation will be added as the codebase is created.
+Septic Systems is an asset-only mod implemented using native Cities: Skylines II prefab components and service upgrade mechanics. Models are created in Blender and imported through the game's Asset Editor.
+
+No custom runtime code or external mod dependencies are required.
 
 ## License
 
